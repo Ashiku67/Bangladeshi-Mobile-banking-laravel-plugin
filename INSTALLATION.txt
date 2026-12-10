@@ -1,0 +1,10 @@
+BANGLADESH MFS PAYMENT GATEWAY v1.0.2
+
+1. Upload ZIP from Botble Admin > Plugins.
+2. Activate Bangladesh MFS Payment Gateway.
+3. Ensure Payment and Ecommerce plugins are active.
+4. Go to Payments > Payment Methods.
+5. Configure each MFS method independently.
+6. Personal mode: add receiver number and instructions.
+7. Merchant mode: add only official credentials/endpoints supplied by the provider.
+8. Use Payments > MFS Verifications to approve/reject personal payments.

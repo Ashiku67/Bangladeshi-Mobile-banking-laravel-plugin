@@ -1,0 +1,1 @@
+<?php return ['name' => 'Bangladesh MFS Payment Gateway'];
